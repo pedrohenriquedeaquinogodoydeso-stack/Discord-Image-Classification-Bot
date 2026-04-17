@@ -87,4 +87,4 @@ async def apresentacao(ctx):
 #TOKEN = 
 #LINK DO BICHO = https://discord.com/oauth2/authorize?client_id=1487170685024600129&permissions=8&integration_type=0&scope=bot
 #
-bot.run('MTQyODgzMjUxMTc4NTU3MDM2NA.GNL7QR.4ZWEtEG8xPoJDK00SHNT0iNOYHF3232DKhcEEM')
+bot.run('TOLKEN')
