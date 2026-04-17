@@ -1,0 +1,2 @@
+0 Com Oculos
+1 sem oculos
